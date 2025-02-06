@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josh - Advogado Criminalista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img src="ICONE MEU PERFIL.png" alt="Logo de Josh - Advogado Criminalista" class="logo">
+        </nav>
+    </header>
+    
+    <div class="nav-space"></div>
+
+    <div class="capa-container">
+        <img src="Dr. Josh Salguetoo.png" alt="Foto de Capa de Josh" class="capa">
+    </div>
+    
+    <section id="formacao-academica" class="section" aria-labelledby="titulo-formacao">
+        <div class="container">
+            <h2 id="titulo-formacao">FORMAÇÃO ACADÊMICA</h2>
+            <div class="underline"></div>
+            
+            <article class="box">
+                <img src="UFMG.png" alt="Logo UFMG" class="box-image">
+                <div class="box-text">
+                    <span>UFMG</span>
+                    <p><strong>Bacharelado</strong></p>
+                    <p>Formado em Direito em 2014, desenvolvendo experiências notáveis na advocacia criminal.</p>
+                </div>
+            </article>
+
+            <article class="box">
+                <img src="USP.png" alt="Logo USP" class="box-image">
+                <div class="box-text">
+                    <span>USP-SP</span>
+                    <p><strong>Pós-Graduação</strong></p>
+                    <p>Especialização em Direito Penal Militar e Processo Penal Militar, concluída em 2017.</p>
+                </div>
+            </article>
+
+            <article class="box">
+                <img src="FACICA.png" alt="Logo FACICA" class="box-image">
+                <div class="box-text">
+                    <span>FACICA - MG</span>
+                    <p><strong>Mestrado</strong></p>
+                    <p>Atualmente cursando mestrado na FACICA, aprofundando conhecimento acadêmico e prático.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="areas-atuacao" class="section" aria-labelledby="titulo-atuacao">
+        <div class="container">
+            <h2 id="titulo-atuacao">ÁREAS DE ATUAÇÃO</h2>
+            <div class="underline"></div>
+            <article class="box">
+                <div class="box-text">
+                    <ul>
+                        <li>OAB - 0000.000.00</li>
+                    </br>
+                    </br>
+                        <li>Defesa em processo criminal, penal e penal militar;</li>
+                        <li>Habeas Corpus;</li>
+                        <li>Tribunal do Júri;</li>
+                        <li>Consultoria e Assessoria criminal e processual penal;</li>
+                    </ul>
+                </div>
+                <div class="box-image">
+                    <img src="Jurista.png" alt="Imagem representativa de áreas de atuação" />
+                </div>
+            </article>
+        </div>
+    </section>    
+
+    <section id="contato-localizacao" class="section" aria-labelledby="titulo-contato">
+        <div class="container">
+            <h2 id="titulo-contato">CONTATO</h2>
+            <div class="underline"></div>
+            <div class="formulario">
+                <div class="box-formulario">
+                    <form id="formContato">
+                        <label for="nome">Nome:</label><br>
+                        <input type="text" id="nome" name="nome" required><br><br>
+                        
+                        <label for="email">E-mail:</label><br>
+                        <input type="email" id="email" name="email" required><br><br>
+                
+                        <label for="telefone">Telefone:</label><br>
+                        <input type="text" id="telefone" name="telefone" required><br><br>
+                
+                        <label for="area">Área de Atuação:</label><br>
+                        <input type="text" id="area" name="area" required><br><br>
+                
+                        <label for="descricao">Descrição do Caso:</label><br>
+                        <textarea id="descricao" name="descricao" required></textarea><br><br>
+                
+                        <button type="button" onclick="enviarEmail()">Enviar</button>
+                    </form>                   
+                </div>
+            </div>
+        </div>
+    </section>    
+
+    <footer>
+        <p>&copy; 2025 Josh - Advogado Criminalista. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
