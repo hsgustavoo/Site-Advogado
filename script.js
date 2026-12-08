@@ -5,11 +5,11 @@ document.addEventListener("DOMContentLoaded", function () {
         form.addEventListener("submit", function (event) {
             const name = form.elements["nome"].value.trim();
             const email = form.elements["email"].value.trim();
-            const telefone = form.elements["telefone"].value.trim();
+            const telefone = form.elements["telefone"].value.replace(/\D/g, "");
             const descricao = form.elements["descricao"].value.trim();
 
-            const emailRegex = /^[a-zA-Z0-9._%+-]+@(gmail\.com|hotmail\.com|outlook\.com|yahoo\.com|icloud\.com)$/;
-            const telefoneRegex = /^\d{15}$/;
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const telefoneRegex = /^\d{10,13}$/;
 
             if (!name || !email || !telefone || !descricao) {
                 alert("Por favor, preencha todos os campos antes de enviar.");
@@ -18,13 +18,13 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             if (!emailRegex.test(email)) {
-                alert("Por favor, insira um e-mail válido (@gmail.com, @hotmail.com, @outlook.com, etc.).");
+                alert("Por favor, insira um e-mail válido.");
                 event.preventDefault();
                 return;
             }
 
             if (!telefoneRegex.test(telefone)) {
-                alert("O telefone deve conter exatamente 15 números.");
+                alert("Informe um telefone válido com DDD (10 a 13 dígitos).");
                 event.preventDefault();
                 return;
             }
@@ -37,11 +37,11 @@ document.addEventListener("DOMContentLoaded", function () {
 function enviarEmail() {
     var nome = document.getElementById('nome').value.trim();
     var email = document.getElementById('email').value.trim();
-    var telefone = document.getElementById('telefone').value.trim();
+    var telefone = document.getElementById('telefone').value.replace(/\D/g, '');
     var area = document.getElementById('area').value.trim();
     var descricao = document.getElementById('descricao').value.trim();
 
-    const emailRegex = /^[a-zA-Z0-9._%+-]+@(gmail\.com|hotmail\.com|outlook\.com|yahoo\.com|icloud\.com)$/;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     const telefoneRegex = /^\d{1,15}$/;
 
     if (!nome || !email || !telefone || !area || !descricao) {
@@ -50,12 +50,12 @@ function enviarEmail() {
     }
 
     if (!emailRegex.test(email)) {
-        alert("Por favor, insira um e-mail válido (@gmail.com, @hotmail.com, @outlook.com, etc.).");
+        alert("Por favor, insira um e-mail válido.");
         return;
     }
 
     if (!telefoneRegex.test(telefone)) {
-        alert("O telefone deve conter exatamente 15 números.");
+        alert("Informe um telefone válido com DDD (10 a 13 dígitos).");
         return;
     }
 
